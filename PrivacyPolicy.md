@@ -188,7 +188,3 @@ This privacy policy is effective from August 1, 2023.
 
 
 
-
-
-
-
