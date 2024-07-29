@@ -1,3 +1,61 @@
+< DailerApps > ('https://www.instagram.com/dailerapps,' hereinafter referred to as 'DailerApps') establishes and discloses this privacy policy as follows to protect and efficiently process the personal information of data subjects and handle related complaints promptly in accordance with Article 30 of the Personal Information Protection Act.
+•	This privacy policy is effective from August 1, 2023.
+
+Article 1 (Purpose of Processing Personal Information)
+DailerApps processes personal information for the following purposes. The personal information being processed will not be used for purposes other than the following, and if the purpose of use changes, necessary measures, including obtaining separate consent under Article 18 of the Personal Information Protection Act, will be taken. We confirm app purchases but do not store information that can identify individuals.
+
+Article 2 (Processing and Retention Period of Personal Information)
+1.	DailerApps processes and retains personal information within the period of retention and use as required by law and agreed upon by data subjects at the time of collecting personal information.
+
+Article 3 (Items of Personal Information to be Processed)
+1.	DailerApps processes the following personal information: We confirm app purchases but do not store information that can identify individuals.
+
+Article 4 (Matters concerning the Provision of Personal Information to Third Parties)
+1.	DailerApps processes personal information only within the scope specified in Article 1 (Purpose of Processing Personal Information) and provides personal information to third parties only in cases falling under Article 17 and Article 18 of the Personal Information Protection Act, such as obtaining consent from the data subject or when required by law.
+
+Article 5 (Matters concerning the Entrustment of Personal Information Processing)
+1.	DailerApps entrusts personal information processing tasks as follows: Recipient of entrustment (trustee): App Store Contents of entrusted tasks: Purchase and payment processing Period of entrustment: Managed by App Store
+2.	If the content of entrusted tasks or the trustee changes, we will promptly disclose it through this privacy policy.
+
+Article 6 (Procedures and Methods of Destruction of Personal Information)
+1.	DailerApps destroys personal information without delay when the retention period of personal information has expired, the processing purpose has been achieved, etc.
+2.	The procedures and methods of destruction are as follows: DailerApps selects personal information that has become unnecessary and obtains approval from DailerApps' personal information protection manager before destroying it. Electronic files are destroyed using a technical method that cannot regenerate records.
+
+Article 7 (Rights and Obligations of Information Subjects and Methods of Exercising Rights)
+1.	Data subjects may exercise the right to access, correct, delete, or suspend processing of their personal information with respect to DailerApps at any time.
+2.	The exercise of rights under paragraph 1 can be done through written, electronic mail, facsimile, etc. in accordance with Article 41(1) of the Personal Information Protection Act, and DailerApps will take immediate action.
+3.	Rights under paragraph 1 may be exercised through a legal representative or agent of the data subject. In this case, a power of attorney pursuant to Form 11 of the Enforcement Regulations of the Personal Information Protection Act must be submitted.
+4.	The right to access and request correction or deletion of personal information may be restricted under Articles 35(4), 37(2), and other provisions of the Personal Information Protection Act.
+5.	In cases where personal information cannot be deleted as it is specified by other laws, access, and correction requests may not be accepted.
+6.	DailerApps verifies whether the requester of rights under paragraph 1 is the data subject or a legal representative and takes action accordingly.
+
+Article 8 (Measures for Securing the Safety of Personal Information) 
+DailerApps takes the following measures to ensure the safety of personal information: Establishment and enforcement of an internal management plan DailerApps establishes and enforces an internal management plan to ensure the safe processing of personal information. Minimization and education of personal information handling staff DailerApps designates personnel to handle personal information and restricts them to a minimum for proper management of personal information.
+
+Article 9 (Installation, Operation, and Refusal of Automatic Personal Information Collection Devices) 
+DailerApps does not use "cookies" to store and retrieve user information.
+
+Article 10 (Personal Information Protection Manager)
+1.	DailerApps is responsible for overall management of personal information processing and has appointed a personal information protection manager as follows:
+•	Contact information for the personal information protection manager: [customer@dailerapps.com](mailto:customer@dailerapps.com)
+2.	Data subjects may contact the personal information protection manager or the relevant department at any time regarding inquiries, complaints, damage relief, etc., related to personal information processing by DailerApps. DailerApps will respond promptly.
+
+Article 11 (Department in Charge of Processing Requests for Access to Personal Information) 
+Data subjects can request access to personal information under Article 35 of the Personal Information Protection Act to the following department: DailerApps will make efforts to ensure that requests for access to personal information are processed promptly.
+
+Article 12 (Remedies for Privacy Violations)
+Data subjects can apply for dispute resolution or consultation with organizations such as the Personal Information Dispute Mediation Committee and the Personal Information Breach Report Center of the Korea Internet & Security Agency to seek remedies for privacy violations caused by personal information breaches. In addition, for reporting and consultation on other personal information breaches, please contact the following organizations:
+•	Personal Information Dispute Mediation Committee: 1833-6972 (without an area code) ([www.kopico.go.kr](http://www.kopico.go.kr/))
+•	Personal Information Breach Report Center: 118 (without an area code) (privacy.kisa.or.kr)
+•	Supreme Prosecutors' Office: 1301 (without an area code) ([www.spo.go.kr](http://www.spo.go.kr/))
+•	National Police Agency: 182 (without an area code) (ecrm.cyber.go.kr)
+Individuals whose rights or interests have been infringed due to measures taken by a public agency or acts of omission in violation of the provisions of Article 35 (Access to Personal Information), Article 36 (Correction or Deletion of Personal Information), and Article 37 (Suspension of Personal Information Processing), pursuant to the Personal Information Protection Act, may request administrative adjudication in accordance with the Administrative Adjudication Act as prescribed by the Central Administrative Appeals Commission. For more details regarding administrative adjudication, please refer to the Central Administrative Appeals Commission website ([www.simpan.go.kr](http://www.simpan.go.kr/)).
+
+Article 13 (Changes to the Privacy Policy)
+This privacy policy is effective from August 1, 2023.
+
+***
+
 < DailerApps >('[https://www.instagram.com/dailerapps'이하](https://www.instagram.com/dailerapps'%EC%9D%B4%ED%95%98) 'DailerApps')은(는) 「개인정보 보호법」 제30조에 따라 정보주체의 개인정보를 보호하고 이와 관련한 고충을 신속하고 원활하게 처리할 수 있도록 하기 위하여 다음과 같이 개인정보 처리방침을 수립·공개합니다.
 
 ○ 이 개인정보처리방침은 2023년 8월 1일부터 적용됩니다.
@@ -80,111 +138,5 @@ DailerApps 은(는) 정보주체의 이용정보를 저장하고 수시로 불�
 
 
 ***
-
-
-< DailerApps > ('https://www.instagram.com/dailerapps,' hereinafter referred to as 'DailerApps') establishes and discloses this privacy policy as follows to protect and efficiently process the personal information of data subjects and handle related complaints promptly in accordance with Article 30 of the Personal Information Protection Act.
-•	This privacy policy is effective from August 1, 2023.
-
-Article 1 (Purpose of Processing Personal Information)
-DailerApps processes personal information for the following purposes. The personal information being processed will not be used for purposes other than the following, and if the purpose of use changes, necessary measures, including obtaining separate consent under Article 18 of the Personal Information Protection Act, will be taken. We confirm app purchases but do not store information that can identify individuals.
-
-Article 2 (Processing and Retention Period of Personal Information)
-1.	DailerApps processes and retains personal information within the period of retention and use as required by law and agreed upon by data subjects at the time of collecting personal information.
-
-Article 3 (Items of Personal Information to be Processed)
-1.	DailerApps processes the following personal information: We confirm app purchases but do not store information that can identify individuals.
-
-Article 4 (Matters concerning the Provision of Personal Information to Third Parties)
-1.	DailerApps processes personal information only within the scope specified in Article 1 (Purpose of Processing Personal Information) and provides personal information to third parties only in cases falling under Article 17 and Article 18 of the Personal Information Protection Act, such as obtaining consent from the data subject or when required by law.
-
-Article 5 (Matters concerning the Entrustment of Personal Information Processing)
-1.	DailerApps entrusts personal information processing tasks as follows: Recipient of entrustment (trustee): App Store Contents of entrusted tasks: Purchase and payment processing Period of entrustment: Managed by App Store
-2.	If the content of entrusted tasks or the trustee changes, we will promptly disclose it through this privacy policy.
-
-Article 6 (Procedures and Methods of Destruction of Personal Information)
-1.	DailerApps destroys personal information without delay when the retention period of personal information has expired, the processing purpose has been achieved, etc.
-2.	The procedures and methods of destruction are as follows: DailerApps selects personal information that has become unnecessary and obtains approval from DailerApps' personal information protection manager before destroying it. Electronic files are destroyed using a technical method that cannot regenerate records.
-
-Article 7 (Rights and Obligations of Information Subjects and Methods of Exercising Rights)
-1.	Data subjects may exercise the right to access, correct, delete, or suspend processing of their personal information with respect to DailerApps at any time.
-2.	The exercise of rights under paragraph 1 can be done through written, electronic mail, facsimile, etc. in accordance with Article 41(1) of the Personal Information Protection Act, and DailerApps will take immediate action.
-3.	Rights under paragraph 1 may be exercised through a legal representative or agent of the data subject. In this case, a power of attorney pursuant to Form 11 of the Enforcement Regulations of the Personal Information Protection Act must be submitted.
-4.	The right to access and request correction or deletion of personal information may be restricted under Articles 35(4), 37(2), and other provisions of the Personal Information Protection Act.
-5.	In cases where personal information cannot be deleted as it is specified by other laws, access, and correction requests may not be accepted.
-6.	DailerApps verifies whether the requester of rights under paragraph 1 is the data subject or a legal representative and takes action accordingly.
-
-Article 8 (Measures for Securing the Safety of Personal Information) 
-DailerApps takes the following measures to ensure the safety of personal information: Establishment and enforcement of an internal management plan DailerApps establishes and enforces an internal management plan to ensure the safe processing of personal information. Minimization and education of personal information handling staff DailerApps designates personnel to handle personal information and restricts them to a minimum for proper management of personal information.
-
-Article 9 (Installation, Operation, and Refusal of Automatic Personal Information Collection Devices) 
-DailerApps does not use "cookies" to store and retrieve user information.
-
-Article 10 (Personal Information Protection Manager)
-1.	DailerApps is responsible for overall management of personal information processing and has appointed a personal information protection manager as follows:
-•	Contact information for the personal information protection manager: [customer@dailerapps.com](mailto:customer@dailerapps.com)
-2.	Data subjects may contact the personal information protection manager or the relevant department at any time regarding inquiries, complaints, damage relief, etc., related to personal information processing by DailerApps. DailerApps will respond promptly.
-
-Article 11 (Department in Charge of Processing Requests for Access to Personal Information) 
-Data subjects can request access to personal information under Article 35 of the Personal Information Protection Act to the following department: DailerApps will make efforts to ensure that requests for access to personal information are processed promptly.
-
-Article 12 (Remedies for Privacy Violations)
-Data subjects can apply for dispute resolution or consultation with organizations such as the Personal Information Dispute Mediation Committee and the Personal Information Breach Report Center of the Korea Internet & Security Agency to seek remedies for privacy violations caused by personal information breaches. In addition, for reporting and consultation on other personal information breaches, please contact the following organizations:
-•	Personal Information Dispute Mediation Committee: 1833-6972 (without an area code) ([www.kopico.go.kr](http://www.kopico.go.kr/))
-•	Personal Information Breach Report Center: 118 (without an area code) (privacy.kisa.or.kr)
-•	Supreme Prosecutors' Office: 1301 (without an area code) ([www.spo.go.kr](http://www.spo.go.kr/))
-•	National Police Agency: 182 (without an area code) (ecrm.cyber.go.kr)
-Individuals whose rights or interests have been infringed due to measures taken by a public agency or acts of omission in violation of the provisions of Article 35 (Access to Personal Information), Article 36 (Correction or Deletion of Personal Information), and Article 37 (Suspension of Personal Information Processing), pursuant to the Personal Information Protection Act, may request administrative adjudication in accordance with the Administrative Adjudication Act as prescribed by the Central Administrative Appeals Commission. For more details regarding administrative adjudication, please refer to the Central Administrative Appeals Commission website ([www.simpan.go.kr](http://www.simpan.go.kr/)).
-
-Article 13 (Changes to the Privacy Policy)
-This privacy policy is effective from August 1, 2023.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
