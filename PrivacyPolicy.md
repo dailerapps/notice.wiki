@@ -1,5 +1,5 @@
 < DailerApps > ('https://www.instagram.com/dailerapps,' hereinafter referred to as 'DailerApps') establishes and discloses this privacy policy as follows to protect and efficiently process the personal information of data subjects and handle related complaints promptly in accordance with Article 30 of the Personal Information Protection Act.
-•	This privacy policy is effective from August 1, 2023.
+•	This privacy policy is effective from November 29, 2026.
 
 Article 1 (Purpose of Processing Personal Information)
 DailerApps processes personal information for the following purposes. The personal information being processed will not be used for purposes other than the following, and if the purpose of use changes, necessary measures, including obtaining separate consent under Article 18 of the Personal Information Protection Act, will be taken. We confirm app purchases but do not store information that can identify individuals.
@@ -66,7 +66,7 @@ This privacy policy is effective from November 29, 2026. (Previous version effec
 
 < DailerApps >('[https://www.instagram.com/dailerapps'이하](https://www.instagram.com/dailerapps'%EC%9D%B4%ED%95%98) 'DailerApps')은(는) 「개인정보 보호법」 제30조에 따라 정보주체의 개인정보를 보호하고 이와 관련한 고충을 신속하고 원활하게 처리할 수 있도록 하기 위하여 다음과 같이 개인정보 처리방침을 수립·공개합니다.
 
-○ 이 개인정보처리방침은 2023년 8월 1일부터 적용됩니다.
+○ 이 개인정보처리방침은 2026년 11월 29일부터 적용됩니다.
 
 제1조(개인정보의 처리 목적)
 
