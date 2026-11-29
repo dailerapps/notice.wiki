@@ -10,6 +10,12 @@ Article 2 (Processing and Retention Period of Personal Information)
 Article 3 (Items of Personal Information to be Processed)
 1.	DailerApps processes the following personal information: We confirm app purchases but do not store information that can identify individuals.
 
+Article 3-2 (Third-Party Advertising Services - Google AdMob)
+1. DailerApps uses Google AdMob, a third-party advertising service provided by Google LLC, to display advertisements within its mobile applications.
+2. To deliver relevant ads, measure ad performance, and prevent fraud, Google and its advertising partners may automatically collect and process certain device and usage information, including device identifiers (such as Apple's Identifier for Advertisers, IDFA), IP address, general location data, device specifications, and ad interaction data.
+3. Users located in the European Economic Area (EEA), the United Kingdom, and Switzerland can manage or withdraw their consent for personalized advertising at any time through the in-app Consent Management Platform (CMP) settings. Users can also limit ad tracking via their iOS device settings (Settings > Privacy & Security > Tracking).
+4. For more information on how Google uses data from apps that use its services, please visit Google's Privacy & Terms: https://policies.google.com/technologies/partner-sites
+
 Article 4 (Matters concerning the Provision of Personal Information to Third Parties)
 1.	DailerApps processes personal information only within the scope specified in Article 1 (Purpose of Processing Personal Information) and provides personal information to third parties only in cases falling under Article 17 and Article 18 of the Personal Information Protection Act, such as obtaining consent from the data subject or when required by law.
 
@@ -32,8 +38,10 @@ Article 7 (Rights and Obligations of Information Subjects and Methods of Exercis
 Article 8 (Measures for Securing the Safety of Personal Information) 
 DailerApps takes the following measures to ensure the safety of personal information: Establishment and enforcement of an internal management plan DailerApps establishes and enforces an internal management plan to ensure the safe processing of personal information. Minimization and education of personal information handling staff DailerApps designates personnel to handle personal information and restricts them to a minimum for proper management of personal information.
 
-Article 9 (Installation, Operation, and Refusal of Automatic Personal Information Collection Devices) 
-DailerApps does not use "cookies" to store and retrieve user information.
+Article 9 (Installation, Operation, and Refusal of Automatic Personal Information Collection Devices)
+1. DailerApps does not directly operate its own servers using HTTP cookies to store user profiles. However, integrated third-party SDKs, such as Google AdMob, may use advertising identifiers, local storage, or similar technologies to serve and measure advertisements.
+2. Users may refuse or restrict the collection of advertising identifiers by adjusting their device privacy settings (iOS Settings > Privacy & Security > Tracking) or by updating their preferences in the app's consent settings.
+
 
 Article 10 (Personal Information Protection Manager)
 1.	DailerApps is responsible for overall management of personal information processing and has appointed a personal information protection manager as follows:
@@ -52,7 +60,7 @@ Data subjects can apply for dispute resolution or consultation with organization
 Individuals whose rights or interests have been infringed due to measures taken by a public agency or acts of omission in violation of the provisions of Article 35 (Access to Personal Information), Article 36 (Correction or Deletion of Personal Information), and Article 37 (Suspension of Personal Information Processing), pursuant to the Personal Information Protection Act, may request administrative adjudication in accordance with the Administrative Adjudication Act as prescribed by the Central Administrative Appeals Commission. For more details regarding administrative adjudication, please refer to the Central Administrative Appeals Commission website ([www.simpan.go.kr](http://www.simpan.go.kr/)).
 
 Article 13 (Changes to the Privacy Policy)
-This privacy policy is effective from August 1, 2023.
+This privacy policy is effective from November 29, 2026. (Previous version effective from August 1, 2023.)
 
 ***
 
@@ -75,6 +83,12 @@ This privacy policy is effective from August 1, 2023.
 앱 구매여부를 확인하지만, 개인을 식별할수 있는 정보를 저장하지 않습니다. 제4조(개인정보의 제3자 제공에 관한 사항)
 
 ① < DailerApps >은(는) 개인정보를 제1조(개인정보의 처리 목적)에서 명시한 범위 내에서만 처리하며, 정보주체의 동의, 법률의 특별한 규정 등 「개인정보 보호법」 제17조 및 제18조에 해당하는 경우에만 개인정보를 제3자에게 제공합니다.
+
+제3조의2 (제3자 광고 서비스 - Google AdMob)
+1. DailerApps는 모바일 애플리케이션 내 광고 게재를 위해 Google LLC가 제공하는 제3자 광고 서비스인 Google AdMob을 이용합니다.
+2. Google 및 광고 파트너는 맞춤형 광고 제공, 광고 성과 측정 및 부정행위 방지를 위해 기기 식별자(Apple의 광고 식별자 IDFA 등), IP 주소, 대략적인 위치 정보, 기기 사양 및 광고 상호작용 데이터를 자동으로 수집·처리할 수 있습니다.
+3. 유럽 경제 지역(EEA), 영국 및 스위스 소재 이용자는 앱 내 동의 관리 플랫폼(CMP) 설정을 통해 언제든지 맞춤형 광고 동의를 관리하거나 철회할 수 있으며, 모든 이용자는 iOS 기기 설정(설정 > 개인정보 보호 및 보안 > 추적)을 통해 광고 추적을 제한할 수 있습니다.
+4. Google이 파트너 앱의 데이터를 처리하는 방식에 대한 자세한 내용은 Google 개인정보 보호 및 약관(https://policies.google.com/technologies/partner-sites)에서 확인할 수 있습니다.
 
 제5조(개인정보처리의 위탁에 관한 사항)
 
@@ -110,9 +124,9 @@ This privacy policy is effective from August 1, 2023.
 
 개인정보 취급 직원의 최소화 및 교육 개인정보를 취급하는 직원을 지정하고 담당자에 한정시켜 최소화 하여 개인정보를 관리하는 대책을 시행하고 있습니다.
 
-제9조(개인정보를 자동으로 수집하는 장치의 설치·운영 및 그 거부에 관한 사항)
-
-DailerApps 은(는) 정보주체의 이용정보를 저장하고 수시로 불러오는 ‘쿠키(cookie)’를 사용하지 않습니다.
+제9조 (개인정보 자동 수집 장치의 설치·운영 및 거부에 관한 사항)
+1. DailerApps는 이용자의 개인정보를 저장하기 위해 자체 서버에서 HTTP 쿠키를 직접 운영하지 않습니다. 다만, 앱에 통합된 Google AdMob 등 제3자 광고 SDK는 광고 제공 및 성과 측정을 위해 광고 식별자, 로컬 저장소 또는 유사 기술을 사용할 수 있습니다.
+2. 이용자는 기기의 개인정보 보호 설정(iOS 설정 > 개인정보 보호 및 보안 > 추적) 또는 앱 내 동의 관리 설정을 변경하여 광고 식별자 수집 및 맞춤형 광고를 거부·제한할 수 있습니다.
 
 제10조 (개인정보 보호책임자에 관한 사항)
 
@@ -132,9 +146,8 @@ DailerApps 은(는) 정보주체의 이용정보를 저장하고 수시로 불�
 
 ※ 행정심판에 대해 자세한 사항은 중앙행정심판위원회([www.simpan.go.kr](http://www.simpan.go.kr/)) 홈페이지를 참고하시기 바랍니다.
 
-제13조(개인정보 처리방침 변경)
-
-① 이 개인정보처리방침은 2023년 8월 1일부터 적용됩니다.
+제13조 (개인정보 처리방침 변경)
+이 개인정보 처리방침은 2026년 11월 29일부터 적용됩니다. (이전 버전 시행일: 2023년 8월 1일)
 
 
 ***
